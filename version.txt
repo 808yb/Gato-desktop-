@@ -1,5 +1,6 @@
-sig 5ba9e03a19e1ebaeb15d6c93382c26401ca816d6248b29560fb8de309de05b6b7b8223e3f8723ad4eef662d2453a1dfeab19c3b3acc6c28cd62bce6bef28e2ec
-build 2026122706
-size 993280
-sha256 30dda7090b58b2e34b02afdebbebc1af4c7050319e86cdec79abbfa573576cfa
-text Neue Augen zum Mischen, ein neues Menü und das Portal zu deinen Freunden.
+sig cdac2b5d3d1787852521ac090a259d206bbaee1cabfca311b78c01ecdc322dd964fda2806b7e253ba7db188071f675b18821be52d1ae9a69e31fe7fbddf3fe4e
+build 2026122711
+size 1053184
+sha256 3f81756078ef7f45197f56647c6fa33e45c9442ba3b9a5a1735e649013a83729
+text Neu: zwölf Tänze, eine Seite für alle Augen, Portal für bis zu vier Gatos. Und ich kann Englisch: Einstellungen, Sprache.
+en   New: twelve dances, all eyes on one page, a portal for up to four Gatos. And I speak English now.

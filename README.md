@@ -57,13 +57,13 @@
 2. Run it and watch him hatch.
 3. If Windows shows a warning, choose **More info**, then **Run anyway**.
 
-English arrives with the next version. The current download still speaks German.
+Gato speaks English and German. He follows your Windows language, and you can switch it under Settings → Language.
 
 <details>
 <summary><b>How does he update?</b></summary>
 <br>
 
-He checks this page every few hours and installs new versions by himself. Only releases digitally signed by the developer are accepted. You can turn this off under Einstellungen → Updates.
+He checks this page every few hours and installs new versions by himself. Only releases digitally signed by the developer are accepted. You can turn this off under Settings → Updates.
 
 </details>
 
@@ -71,7 +71,7 @@ He checks this page every few hours and installs new versions by himself. Only r
 <summary><b>What happens to the things I copy?</b></summary>
 <br>
 
-They stay in your PC's memory and are gone as soon as Gato quits. You can turn this off under Kopien → Merken.
+They stay in your PC's memory and are gone as soon as Gato quits. You can turn this off under Copies → Remember copies.
 
 </details>
 
@@ -79,6 +79,6 @@ They stay in your PC's memory and are gone as soon as Gato quits. You can turn t
 <summary><b>What is the portal?</b></summary>
 <br>
 
-A room where your Gato meets a friend's Gato on another PC. You both enter the same code. A small [relay](portal) passes on looks, name, position and emotes, and stores none of it.
+A room where your Gato meets up to three friends' Gatos on other PCs. Everyone enters the same code. When one of them dances, the others join in. A small [relay](portal) passes on looks, name, position and emotes, and stores none of it.
 
 </details>
