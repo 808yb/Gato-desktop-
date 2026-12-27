@@ -1,6 +1,6 @@
-sig cdac2b5d3d1787852521ac090a259d206bbaee1cabfca311b78c01ecdc322dd964fda2806b7e253ba7db188071f675b18821be52d1ae9a69e31fe7fbddf3fe4e
-build 2026122711
-size 1053184
-sha256 3f81756078ef7f45197f56647c6fa33e45c9442ba3b9a5a1735e649013a83729
-text Neu: zwölf Tänze, eine Seite für alle Augen, Portal für bis zu vier Gatos. Und ich kann Englisch: Einstellungen, Sprache.
-en   New: twelve dances, all eyes on one page, a portal for up to four Gatos. And I speak English now.
+sig faff3a0828e304e8c7d2ea5e997a8340eab4a5fac0279ede9ee8a465cd623dad4a97e544c0fb6c45bffe74873c7a958ab66da3878f3d6ccd47f66f365e7829c3
+build 2026122715
+size 1098240
+sha256 876ef21fbbf722213019dafa1d3e0e87d40feae542aee3b4a2ce41a820c09623
+text Neu: Auspacken mit Augen-Action und Enthüllung, Farbrausch, Er sieht rot, Augen-Roulette. Und wenn du kurz weg bist, treiben meine Augen davon.
+en   New: a wild unboxing with a big eye reveal, color rush, seeing red, eye roulette. And when you step away, my eyes drift off.
