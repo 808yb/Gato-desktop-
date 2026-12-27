@@ -1,5 +1,5 @@
-sig 74a2a99d3f36ee7828802805368341c76dcd6d36c022c5c875ef887a514f3f66da46a50bd688679a0adafc7bf0b1c735b7c6027291f7158361055a2b566ef3d0
-build 2026122601
-size 748544
-sha256 94ef1cbb9f0f9a9c76cfdf7a881bf6041744f6a615c1d88827187c7a6147d46f
-text Ich hole mir Updates jetzt selbst.
+sig 5ba9e03a19e1ebaeb15d6c93382c26401ca816d6248b29560fb8de309de05b6b7b8223e3f8723ad4eef662d2453a1dfeab19c3b3acc6c28cd62bce6bef28e2ec
+build 2026122706
+size 993280
+sha256 30dda7090b58b2e34b02afdebbebc1af4c7050319e86cdec79abbfa573576cfa
+text Neue Augen zum Mischen, ein neues Menü und das Portal zu deinen Freunden.

@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="bilder/gato.webp" width="100%" alt="Gato, eine schwarze Kugel mit bunten Augen">
+  <img src="images/hero.webp" width="100%" alt="Gato, a black ball with colorful eyes, tumbling around his own name">
 </p>
 
-<h3 align="center">Er wohnt auf deinem Desktop.</h3>
+<h3 align="center">A small creature that lives on your desktop.</h3>
 
 <p align="center">
-  Gato schwebt am Rand, schaut dir beim Tippen zu, tanzt zu deiner Musik<br>
-  und kommt vorbei, wenn du etwas brauchst.
+  Gato floats at the edge of your screen, watches you type, dances to your music<br>
+  and drops by when you need something.
 </p>
 
 <p align="center">
-  <a href="https://github.com/808yb/Gato-desktop-/raw/main/Gato.exe"><img src="bilder/laden.png" height="56" alt="Für Windows laden"></a>
+  <a href="https://github.com/808yb/Gato-desktop-/raw/main/Gato.exe"><img src="images/download.png" height="56" alt="Download for Windows"></a>
 </p>
 
 <br>
@@ -18,26 +18,26 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="bilder/menue.webp" width="100%" alt="Gato mit seinem Menü aus schwarzen Blasen"><br>
-      <b>Ein Griff, alles da</b><br>
-      <kbd>Strg</kbd> + <kbd>Alt</kbd> + <kbd>G</kbd> öffnet sein Menü.
+      <img src="images/menu.webp" width="100%" alt="Gato between the two black cards of his menu"><br>
+      <b>Everything in one place</b><br>
+      <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>G</kbd> opens his menu.
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="bilder/kopien.webp" width="100%" alt="Gato mit Gedankenblasen, in denen Kopien stehen"><br>
-      <b>Denkt an deine Kopien</b><br>
-      Die letzten zehn holst du mit einem Klick zurück.
+      <img src="images/copies.webp" width="100%" alt="Gato with thought bubbles that hold copied text"><br>
+      <b>Remembers what you copy</b><br>
+      Your last ten copies are one click away.
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="bilder/timer.webp" width="100%" alt="Gato neben einem Drehrad für Stunden, Minuten und Sekunden"><br>
-      <b>Erinnert dich</b><br>
-      Er gibt erst Ruhe, wenn du ihn anklickst.
+      <img src="images/timer.webp" width="100%" alt="Gato next to a wheel for hours, minutes and seconds"><br>
+      <b>Reminds you</b><br>
+      He won't let it go until you click him.
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="bilder/pipette.webp" width="100%" alt="Gato nimmt mit einer Lupe eine Farbe auf"><br>
-      <b>Trinkt Farben</b><br>
-      Klick auf eine Farbe, und der Code ist kopiert.
+      <img src="images/picker.webp" width="100%" alt="Gato picking up a color with a magnifier"><br>
+      <b>Drinks colors</b><br>
+      Click any color on screen and its code is copied.
     </td>
   </tr>
 </table>
@@ -45,30 +45,40 @@
 <br>
 
 <p align="center">
-  <img src="bilder/augen.webp" width="100%" alt="Elf Gatos mit verschiedenen Augen"><br><br>
-  <b>Elf Paar Augen.</b> Welche deiner bekommt, zeigt sich beim Schlüpfen.
+  <img src="images/eyes.webp" width="100%" alt="Gato switching between six pupils and many colors"><br><br>
+  <b>Six pupils and many more colors.</b> You find out which ones yours gets when he hatches.
 </p>
 
 <br>
 
-## So zieht er ein
+## Getting started
 
-1. Lade `Gato.exe` und leg sie in einen festen Ordner, zum Beispiel Dokumente.
-2. Starte sie und schau ihm beim Schlüpfen zu.
-3. Falls Windows warnt: **Weitere Informationen**, dann **Trotzdem ausführen**.
+1. Download `Gato.exe` and put it in a permanent folder, for example Documents.
+2. Run it and watch him hatch.
+3. If Windows shows a warning, choose **More info**, then **Run anyway**.
+
+Gato currently speaks German only.
 
 <details>
-<summary><b>Wie bekommt er Updates?</b></summary>
+<summary><b>How does he update?</b></summary>
 <br>
 
-Er schaut alle paar Stunden hier nach und holt sich neue Versionen selbst. Installiert wird nur, was vom Entwickler digital unterschrieben ist. Abschalten kannst du das unter Einstellungen → Updates.
+He checks this page every few hours and installs new versions by himself. Only releases digitally signed by the developer are accepted. You can turn this off under Einstellungen → Updates.
 
 </details>
 
 <details>
-<summary><b>Was passiert mit meinen Kopien?</b></summary>
+<summary><b>What happens to the things I copy?</b></summary>
 <br>
 
-Sie bleiben im Arbeitsspeicher deines PCs und sind weg, sobald Gato beendet wird. Unter Kopien → Merken schaltest du das ab.
+They stay in your PC's memory and are gone as soon as Gato quits. You can turn this off under Kopien → Merken.
+
+</details>
+
+<details>
+<summary><b>What is the portal?</b></summary>
+<br>
+
+A room where your Gato meets a friend's Gato on another PC. You both enter the same code. A small [relay](portal) passes on looks, name, position and emotes, and stores none of it.
 
 </details>
