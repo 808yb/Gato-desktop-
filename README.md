@@ -57,7 +57,7 @@
 2. Run it and watch him hatch.
 3. If Windows shows a warning, choose **More info**, then **Run anyway**.
 
-Gato currently speaks German only.
+English arrives with the next version. The current download still speaks German.
 
 <details>
 <summary><b>How does he update?</b></summary>
