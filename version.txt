@@ -1,6 +1,6 @@
-sig cab812e11ed60e4bc82015fc30fde0144e4aacb9911d893d5a0340768ce9c71be10781ff0705c4ed6c396a7e8e233b7de49eab7dc29525e22a318f728584d29a
-build 2026122804
-size 1156096
-sha256 794091c03231774b2363e390a9513688e3c6d5272bd8e1a765602c765f59ba09
-text Neu: Heulkrampf, Kurzschluss, Verknallt und Warp. Streichle mich lange oder schleuder mich weg. Und ich hasse jetzt mehr: Task-Manager, Feststelltaste, volle Lautstärke.
-en   New: crying fits, short circuits, smitten and warp. Pet me for long or fling me away. And I hate more now: Task Manager, caps lock, full volume.
+sig fa26528793d2c8811c98a743fc4d0736afb8ce6875b31d7a0f43c64273cefcf0532e4e952000fed857d2831f5fba7f97975ff68d25931771e0bc5571cc1e2948
+build 2026122806
+size 1160704
+sha256 c28b82078752b8c63ac1c540af622012065daf896e95caeb1f241da4699b308f
+text Neu: Feuerwerk, wenn ein Download fertig ist. Schiebst du ihn beim Tippen weg, schaut er von weitem zu. Nachtleuchten abschaltbar.
+en   New: Fireworks when a download is done. Push him away while typing and he watches from afar. Night glow can be turned off.
