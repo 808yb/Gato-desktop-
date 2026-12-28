@@ -1,6 +1,6 @@
-sig faff3a0828e304e8c7d2ea5e997a8340eab4a5fac0279ede9ee8a465cd623dad4a97e544c0fb6c45bffe74873c7a958ab66da3878f3d6ccd47f66f365e7829c3
-build 2026122715
-size 1098240
-sha256 876ef21fbbf722213019dafa1d3e0e87d40feae542aee3b4a2ce41a820c09623
-text Neu: Auspacken mit Augen-Action und Enthüllung, Farbrausch, Er sieht rot, Augen-Roulette. Und wenn du kurz weg bist, treiben meine Augen davon.
-en   New: a wild unboxing with a big eye reveal, color rush, seeing red, eye roulette. And when you step away, my eyes drift off.
+sig cab812e11ed60e4bc82015fc30fde0144e4aacb9911d893d5a0340768ce9c71be10781ff0705c4ed6c396a7e8e233b7de49eab7dc29525e22a318f728584d29a
+build 2026122804
+size 1156096
+sha256 794091c03231774b2363e390a9513688e3c6d5272bd8e1a765602c765f59ba09
+text Neu: Heulkrampf, Kurzschluss, Verknallt und Warp. Streichle mich lange oder schleuder mich weg. Und ich hasse jetzt mehr: Task-Manager, Feststelltaste, volle Lautstärke.
+en   New: crying fits, short circuits, smitten and warp. Pet me for long or fling me away. And I hate more now: Task Manager, caps lock, full volume.
